@@ -1,0 +1,5 @@
+Healthcare uses AI to analyze medical data and assist in diagnosis.
+Electronic Health Records (EHR) store patient information digitally.
+Telemedicine allows patients to consult doctors remotely.
+AI is used to predict diseases and recommend treatments.
+Wearable devices like smartwatches track heart rate and activity levels.

@@ -1,0 +1,6 @@
+groq
+langchain
+faiss-cpu
+pandas
+requests
+python-dotenv

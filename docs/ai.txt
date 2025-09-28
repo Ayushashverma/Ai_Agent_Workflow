@@ -1,0 +1,5 @@
+Artificial Intelligence (AI) is the simulation of human intelligence in machines.
+AI systems can perform reasoning, learning, and decision-making.
+Machine Learning is a subset of AI that uses data to train algorithms.
+Deep Learning models like neural networks are used in computer vision and NLP.
+Applications include chatbots, autonomous vehicles, and fraud detection.

@@ -1,0 +1,5 @@
+Cloud computing provides on-demand access to computing resources.
+Major providers include Amazon Web Services (AWS), Microsoft Azure, and Google Cloud.
+Cloud services include storage, databases, and virtual machines.
+Advantages are scalability, cost efficiency, and remote accessibility.
+Cloud security ensures data is protected from unauthorized access.

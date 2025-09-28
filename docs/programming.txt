@@ -1,0 +1,5 @@
+Programming is the process of writing instructions for computers.
+Popular languages include Python, Java, C++, and JavaScript.
+Python is widely used for AI and data science projects.
+Java is known for its portability across platforms.
+Debugging is the process of finding and fixing errors in code.
